@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency-Hotline</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>  
+<nav class="bg-white md:px-[60px] ">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+    <div class="flex items-center space-x-3 rtl:space-x-reverse">
+        <img class="h-[50px] w-[50px]" src="assets/logo.png" alt="">
+        <p class=" text-[#006747]  font-extrabold">Emergency<br/>Service</p>
+    </div>
+    <button data-collapse-toggle="navbar-default" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-default" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+    <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+      <ul class="font-medium flex flex-col p-4 gap-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white ">
+       
+        <li>
+         <div class="flex gap-5 rounded-3xl bg-[#00a63e]/10  justify-center items-center p-4">
+             <p id="love" class="font-bold">0</p>
+            <img class=" h-[30px] w-[30px]" src="assets/heart.png" alt="">
+            
+        </div>
+        </li>
+        <li>
+         <div class="flex gap-5 rounded-3xl bg-[#00a63e]/10  justify-center p-4">
+             <p id="coin" class="font-bold">100</p>
+            <img class=" h-[24px] w-[24px]" src="assets/coin.png" alt="">
+            
+        </div>
+        </li>
+        <li>
+          <div class="min-w-[100px] rounded-3xl bg-[#00a63e]  flex justify-center text-center items-center text-white p-4">
+             <p class="font-bold"><span id="count">0</span>  Copy</p>
+            
+        </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <header class="flex flex-col items-center py-4 gap-4 text-center text-white bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] ">
+        <img class="h-[92px] w-[92px]" src="assets/logo-dark.png" alt="">
+        <h1 class="font-bold text-lg">Emergency Service Directory</h1>
+        <p>Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+    </header>
+    <main class="grid grid-cols-1 md:grid-cols-5 px-5 mx-auto bg-green-50 pt-7">
+            <div class="col-span-1 md:col-span-4 grid grid-cols-1 md:grid-cols-3 gap-5  ">
+    
+
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class=" fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class="tittle text-lg font-bold tracking-wide text-black">
+      National Emergency Number
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      National Emergency
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      999
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        All
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="call-btn  py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/police.png" alt="" class="rounded-lg bg-[#DFEFFF] p-1 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" title text-lg font-bold tracking-wide text-black">
+      Police Helpline Number
+    </h5>
+
+    <!-- Text -->
+    <p class="subtitle mb-2 text-base text-gray-400">
+      Police
+    </p>
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
+      999
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Police
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/fire-service.png" alt="" class="rounded-lg bg-[#FFE3E2] p-1 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Fire Service Number
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Fire Service
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      999
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Fire
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+     <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Ambulance Service
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Ambulance
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      1994-999999
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Health
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Women & Child Helpline
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Women & Child Helpline
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      109
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Help
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Anti-Corruption Helpline
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Anti-Corruption
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      106
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Govt.
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+     <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Electricity Helpline
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Electricity Outage
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      16216
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        Electricity
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Brac Helpline
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Brac
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      16445
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        NGO
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+<div class="block rounded-lg bg-white shadow-lg text-left">
+
+  <!-- Card header -->
+  <div class=" px-6 py-4 flex items-center justify-between">
+    
+  <img src="./assets/emergency.png" alt="" class="rounded-lg bg-[#FFE3E2] p-2 h-[32px] w-[32px]">
+      
+
+	<i onclick="loveCount()" class="fa-regular fa-heart text-black"></i> 
+  </div>
+  <!-- Card body -->
+  <div class="p-6">
+
+    <!-- Title -->
+    <h5 class=" text-lg font-bold tracking-wide text-black">
+      Bangladesh Railway Helpline 
+    </h5>
+
+    <!-- Text -->
+    <p class="mb-2 text-base text-gray-400">
+      Bangladesh Railway
+    </p>
+    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+      163
+    </p>
+    <span
+        class="inline-block whitespace-nowrap  bg-gray-100 px-[0.65em] pb-[0.25em] pt-[0.35em] text-center align-baseline text-[0.75em]  leading-none text-gray-700 rounded-lg">
+        All
+      </span>
+
+    <!-- Button -->
+   <div class="flex mt-4 md:mt-6">
+            <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
+            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+        </div>
+
+  </div>
+
+</div>
+<!-- Card --></div>
+</div>
+        <div class="shadow-lg rounded-2xl col-span-1 md:col-span-1">
+          <div class=" flex justify-between items-center p-4">
+                <span><i class="fa-solid fa-clock-rotate-left"></i> Call History</span>
+                <button id="clear-history" class="btn bg-[#00A63E] text-white h-[40px] w-[100px] rounded-full">Clear</button>
+            </div>
+
+            <!-- history -->
+             <div id="history-container"></div>
+        </div>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
