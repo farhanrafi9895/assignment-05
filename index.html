@@ -9,8 +9,8 @@
 <link rel="stylesheet" href="index.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
-<body>  
-<nav class="bg-white md:px-[60px] ">
+<body class="relative">  
+<nav class="bg-white md:px-[60px] sticky top-0 z-50 shadow ">
   <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
     <div class="flex items-center space-x-3 rtl:space-x-reverse">
         <img class="h-[50px] w-[50px]" src="assets/logo.png" alt="">
@@ -58,7 +58,7 @@
             <div class="col-span-1 md:col-span-4 grid grid-cols-1 md:grid-cols-3 gap-5  ">
     
 
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-1 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -73,15 +73,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class="tittle text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       National Emergency Number
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       National Emergency
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       999
     </p>
     <span
@@ -99,7 +99,7 @@
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card -2 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -140,7 +140,7 @@
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-3 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -155,15 +155,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Fire Service Number
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Fire Service
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       999
     </p>
     <span
@@ -174,14 +174,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-     <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+     <div class="  bg-gray-300 rounded-xl"><!-- Card-4 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -196,15 +196,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Ambulance Service
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Ambulance
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       1994-999999
     </p>
     <span
@@ -215,14 +215,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-5 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -237,15 +237,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Women & Child Helpline
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Women & Child Helpline
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       109
     </p>
     <span
@@ -256,14 +256,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-6 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -278,15 +278,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Anti-Corruption Helpline
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class=" subtitle mb-2 text-base text-gray-400">
       Anti-Corruption
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       106
     </p>
     <span
@@ -297,14 +297,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-     <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+     <div class="  bg-gray-300 rounded-xl"><!-- Card-7 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -319,15 +319,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Electricity Helpline
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Electricity Outage
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       16216
     </p>
     <span
@@ -338,14 +338,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-7 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -360,15 +360,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Brac Helpline
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Brac
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       16445
     </p>
     <span
@@ -379,14 +379,14 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>
 
 </div>
 <!-- Card --></div>
-    <div class="  bg-gray-300 rounded-xl"><!-- Card -->
+    <div class="  bg-gray-300 rounded-xl"><!-- Card-8 -->
 <div class="block rounded-lg bg-white shadow-lg text-left">
 
   <!-- Card header -->
@@ -401,15 +401,15 @@
   <div class="p-6">
 
     <!-- Title -->
-    <h5 class=" text-lg font-bold tracking-wide text-black">
+    <h5 class="title text-lg font-bold tracking-wide text-black">
       Bangladesh Railway Helpline 
     </h5>
 
     <!-- Text -->
-    <p class="mb-2 text-base text-gray-400">
+    <p class="subtitle mb-2 text-base text-gray-400">
       Bangladesh Railway
     </p>
-    <p id="card-text" class="mb-2 text-xl font-bold text-black-500">
+    <p id="card-text" class="call-number mb-2 text-xl font-bold text-black-500">
       163
     </p>
     <span
@@ -420,7 +420,7 @@
     <!-- Button -->
    <div class="flex mt-4 md:mt-6">
             <a href="#"  onclick="copyText('card-text')" class="py-2 px-4 ms-2 text-sm font-medium text-gray-900 focus:outline-none bg-white rounded-lg border border-gray-200 hover:bg-gray-100  w-[48%] text-center"><i class="fa-regular fa-copy"></i> Copy</a>
-            <a href="#" class="py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
+            <a href="#" class="call-btn py-2 px-4 ms-2 text-md font-medium  bg-[#00A63E]  rounded-lg  w-[48%] text-center text-white"><i class="fa-solid fa-phone"></i>  Call</a>
         </div>
 
   </div>

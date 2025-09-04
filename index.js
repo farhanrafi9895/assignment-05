@@ -7,6 +7,10 @@ function copyText(cardId) {
       count.innerText = parseInt(count.innerText) + 1;
   
     }
+    function loveCount(){
+     const count = document.getElementById('love');
+      count.innerText = parseInt(count.innerText) + 1;
+    }
 
 const btns = document.getElementsByClassName("call-btn");
 const history = document.getElementById("history-container");
@@ -16,7 +20,8 @@ const totalCoin = document.querySelector("#coin");
     let coins = parseInt(totalCoin.innerText);
 
 for(let i=0; i<btns.length; i++){
-    btns[i].addEventListener("click", function (){
+    btns[i].addEventListener("click", function (e){
+        e.preventDefault();
         const card = btns[i].parentNode.parentNode;
         const title = card.querySelector(".title").innerText;
         const subtitle = card.querySelector(".subtitle").innerText;
@@ -29,7 +34,7 @@ for(let i=0; i<btns.length; i++){
 
         coins -= 20;
         totalCoin.innerText = coins;
-        alert("Calling \n" + title + " " + number);
+        alert("Calling \n" + title + " \n"+ subtitle + ": " + number);
 
         let div = document.createElement("div");
         div.className = "flex justify-between items-center bg-gray-200 mx-3 shadow p-2 rounded mb-2";
